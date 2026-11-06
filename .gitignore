@@ -1,0 +1,17 @@
+﻿# Excluir publisher independiente: Outbox pertenece a los microservicios
+/publisher-outbox/
+
+# Artefactos Maven
+**/target/
+
+# Configuración local y posibles secretos
+**/local.settings.json
+
+# Archivos de entorno
+.env
+.env.*
+!.env.example
+
+# Configuración local de IDE
+.idea/
+.vscode/

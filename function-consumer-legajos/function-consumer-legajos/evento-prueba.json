@@ -1,0 +1,16 @@
+﻿[
+  {
+    "id": "7cd18b0f-a83f-420d-8417-bbc0ffc35829",
+    "eventType": "Legga.Auditoria.Prueba",
+    "subject": "legajos/prueba",
+    "eventTime": "2026-11-02T22:15:00Z",
+    "dataVersion": "1.0",
+    "metadataVersion": "1",
+    "data": {
+      "actorId": "usuario-prueba",
+      "legajoId": "legajo-prueba-001",
+      "mensaje": "Evento de prueba para verificar persistencia en PostgreSQL",
+      "resultado": "RECIBIDO"
+    }
+  }
+]
